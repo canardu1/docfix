@@ -10,7 +10,7 @@ use app::{build_main_menu, encode_rep_to_file, create_bitmap_rep_pub, AppDelegat
 fn main() {
     let mtm = MainThreadMarker::new().expect("l'app deve partire sul main thread");
 
-    // CLI mode: `aggiusta-documenti <input> <output>`
+    // CLI mode: `docfix <input> <output>`
     // Useful for tests and batch. With no arguments the GUI starts.
     let args: Vec<String> = std::env::args().collect();
     if args.len() >= 3 {

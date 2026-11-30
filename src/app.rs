@@ -406,7 +406,7 @@ impl AppDelegate {
             )
         };
         unsafe { window.setReleasedWhenClosed(false) };
-        window.setTitle(ns_string!("Aggiusta Documenti"));
+        window.setTitle(ns_string!("DocFix"));
         unsafe { window.setContentMinSize(NSSize::new(900.0, 600.0)) };
         window.setDelegate(Some(ProtocolObject::from_ref(self)));
 

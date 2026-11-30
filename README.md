@@ -1,4 +1,4 @@
-# Aggiusta Documenti
+# DocFix
 
 A native macOS app written in **Rust** that "fixes" photos of documents: it detects
 the edges, straightens the perspective, crops the document and cleans the
@@ -33,7 +33,7 @@ scanning in Apple Notes.
 ## Usage
 
 ```
-open "Aggiusta Documenti.app"
+open "DocFix.app"
 ```
 
 or run directly:
@@ -51,7 +51,7 @@ The corrected result appears on the right, ready to save (⌘S).
 ### Batch mode (terminal)
 
 ```
-aggiusta-documenti input.jpg output.png
+docfix input.jpg output.png
 ```
 
 ### Environment variables
@@ -63,7 +63,7 @@ aggiusta-documenti input.jpg output.png
 
 ```
 cargo build --release        # binary in target/release/
-./make_app.sh                # creates "Aggiusta Documenti.app"
+./make_app.sh                # creates "DocFix.app"
 ```
 
 Requirements: a recent Rust toolchain, macOS 13+ (the segmentation fallback

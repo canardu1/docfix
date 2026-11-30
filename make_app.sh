@@ -1,5 +1,5 @@
 #!/bin/bash
-# Crea Aggiusta Documenti.app nella cartella del progetto.
+# Builds DocFix.app in the project folder.
 set -e
 cd "$(dirname "$0")"
 
@@ -10,10 +10,10 @@ fi
 
 cargo build --release
 
-APP="Aggiusta Documenti.app"
+APP="DocFix.app"
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS"
-cp target/release/aggiusta-documenti "$APP/Contents/MacOS/"
+cp target/release/docfix "$APP/Contents/MacOS/"
 
 cat > "$APP/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
@@ -21,17 +21,17 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
 <plist version="1.0">
 <dict>
     <key>CFBundleName</key>
-    <string>Aggiusta Documenti</string>
+    <string>DocFix</string>
     <key>CFBundleDisplayName</key>
-    <string>Aggiusta Documenti</string>
+    <string>DocFix</string>
     <key>CFBundleIdentifier</key>
-    <string>it.docpipe.aggiusta-documenti</string>
+    <string>com.github.canardu1.docfix</string>
     <key>CFBundleVersion</key>
     <string>1.0</string>
     <key>CFBundleShortVersionString</key>
     <string>1.0</string>
     <key>CFBundleExecutable</key>
-    <string>aggiusta-documenti</string>
+    <string>docfix</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>LSMinimumSystemVersion</key>
