@@ -1,0 +1,14 @@
+[package]
+name = "aggiusta-documenti"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+objc2 = "0.6.5"
+objc2-app-kit = { version = "0.3.2", features = ["objc2-uniform-type-identifiers"] }
+objc2-core-foundation = "0.3.2"
+objc2-core-graphics = "0.3.2"
+objc2-core-image = "0.3.2"
+objc2-foundation = "0.3.2"
+objc2-uniform-type-identifiers = "0.3.2"
+objc2-vision = "0.3.2"
